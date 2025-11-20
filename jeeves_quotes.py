@@ -1,0 +1,20 @@
+quotes = [
+                "I marmaladed a slice of toast with something of a flourish, and I don’t suppose I have ever come much closer to saying ‘Tra-la-la’ as I did the lathering, for I was feeling in mid-season form this morning.",
+                "I hadn't the heart to touch my breakfast. I told Jeeves to drink it himself.",
+                "A melancholy-looking man, he had the appearance of one who has searched for the leak in life's gas-pipe with a lighted candle.",
+                "Warm-hearted! I should think he has to wear asbestos vests!", 
+                "We Woosters do not lightly forget. At least, we do - some things - appointments, and people's birthdays, and letters to post, and all that - but not an absolutely bally insult like the above.", 
+                "I suppose he must have taken about a nine or something in hats. Shows what a rotten thing it is to let your brain develop too much.", 
+                "I've found, as a general rule of life, that the things you think are going to be the scaliest nearly always turn out not so bad after all.",
+                "It was one of those cases where you approve the broad, general principle of an idea but can't help being in a bit of a twitter at the prospect of putting it into practical effect. I explained this to Jeeves, and he said much the same thing had bothered Hamlet.",
+                "The voice of love seemed to call to me, but it was a wrong number.",
+                "I pressed down the mental accelerator. The old lemon throbbed fiercely. I got an idea.",
+                "Honoria, you see, is one of those robust, dynamic girls with the muscles of a welter-weight and a laugh like a squadron of cavalry charging over a tin bridge. A beastly thing to have to face over the breakfast table. Brainy, moreover.",
+                "There are moments, Jeeves, when one asks oneself, 'Do trousers matter?' ""The mood will pass, sir."" ",
+                "At the age of eleven or thereabouts women acquire a poise and an ability to handle difficult situations which a man, if he is lucky, manages to achieve somewhere in the later seventies.",
+                "Intoxicated? The word did not express it by a mile. He was oiled, boiled, fried, plastered, whiffled, sozzled, and blotto.",
+                "She fitted into my biggest arm-chair as if it had been built round her by someone who knew they were wearing arm-chairs tight about the hips that season",
+                "That’s the way to get on in the world – by grabbing your opportunities. Why, what’s Big Ben but a wrist-watch that saw its chance and made good?",
+                "It was one of those still evenings you get in the summer, when you can hear a snail clear its throat a mile away.",
+                "'What ho!' I said. 'What ho!' said Motty. 'What ho! What ho!' 'What ho! What ho! What ho!' After that it seemed rather difficult to go on with the conversation."
+                ]

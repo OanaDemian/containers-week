@@ -1,0 +1,20 @@
+# Ignore Python cache files
+*.pyc
+__pycache__/
+
+# Ignore virtual environment directories
+venv/
+.env/
+
+# Ignore local development files
+*.log
+
+# Ignore Git files
+.git/
+.gitignore
+
+# Ignore IDE/editor config files
+.vscode/
+
+## Ignore excalidraw files
+.excalidraw/

@@ -1,0 +1,17 @@
+# Python cache files
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+.env/
+
+# Logs
+*.log
+
+# Docker-related files
+.env.docker
+
+# Ignore Docker volumes and containers
+docker-compose.override.yml
+docker-compose.override.yaml
